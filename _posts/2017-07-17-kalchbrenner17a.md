@@ -37,6 +37,7 @@ author:
   family: Kalchbrenner
 - given: Aäron
   family: Oord
+  prefix: van den
 - given: Karen
   family: Simonyan
 - given: Ivo

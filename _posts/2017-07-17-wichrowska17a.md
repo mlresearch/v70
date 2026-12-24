@@ -51,6 +51,7 @@ author:
   family: Denil
 - given: Nando
   family: Freitas
+  prefix: de
 - given: Jascha
   family: Sohl-Dickstein
 date: 2017-07-17
