@@ -22,7 +22,7 @@ abstract: Kernel online convex optimization (KOCO) is a framework combining the 
   much higher $O(t^2)$ space and time complexity. In this paper, we introduce kernel
   online Newton step (KONS), a new second-order KOCO method that also achieves $O(deff\log
   T)$ regret. To address the computational complexity of second-order methods, we
-  introduce a new matrix sketching algorithm for the kernel matrix~$K$, and show that
+  introduce a new matrix sketching algorithm for the kernel matrix $K$, and show that
   for a chosen parameter $\gamma \leq 1$ our Sketched-KONS reduces the space and time
   complexity by a factor of $\gamma^2$ to $O(t^2\gamma^2)$ space and time per iteration,
   while incurring only $1/\gamma$ times more regret.
